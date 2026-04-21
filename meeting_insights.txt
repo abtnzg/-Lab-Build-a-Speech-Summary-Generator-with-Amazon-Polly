@@ -1,0 +1,30 @@
+Meeting Summary — Q2 Product Planning
+Date: April 15, 2025
+Attendees: Sarah Ahmed (Product), Noreen Aghaa (Engineering), Selena Ameen (Design), Tom Weller (Marketing)
+
+--- Key Discussion Points ---
+
+1. Roadmap Priorities
+The team aligned on three focus areas for Q2: improving onboarding flow, launching the mobile dashboard, and addressing the top five customer-reported bugs. Noreen confirmed engineering capacity supports all three if design assets are delivered by April 28.
+
+2. Mobile Dashboard Timeline
+Selena presented updated wireframes. The team approved the layout with minor revisions to the navigation bar. Target release date is May 30. A beta will go out to 200 selected users on May 16.
+
+3. Customer Feedback Review
+Tom shared NPS data from Q1. The score dropped from 47 to 41, largely tied to onboarding friction. Sarah Ahmed proposed a dedicated sprint in the first two weeks of May to address the top three onboarding drop-off points.
+
+4. Open Items
+- Noreen to share revised engineering estimates by April 18.
+- Selena to deliver final mobile assets by April 28.
+- Tom to draft beta recruitment email by April 22.
+- Sarah to schedule a mid-sprint check-in for May 9.
+
+--- Action Items Summary ---
+Owner: Noreen Aghaa   | Task: Revised engineering estimates | Due: April 18
+Owner: Selena Ameen   | Task: Final mobile design assets  | Due: April 28
+Owner: Tom Weller     | Task: Beta recruitment email      | Due: April 22
+Owner: Sarah Ahmed    | Task: Schedule May 9 check-in     | Due: April 17
+
+--- Next Meeting ---
+Date: April 25, 2025 at 2:00 PM
+Agenda: Engineering estimate review and onboarding sprint kickoff

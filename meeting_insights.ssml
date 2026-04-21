@@ -1,0 +1,81 @@
+<speak>
+  <p>
+    <prosody rate="slow" volume="loud">Meeting Summary.</prosody>
+    <break time="500ms"/>
+    Q2 Product Planning. Recorded on April 15, 2025.
+    <break time="400ms"/>
+    Attendees: Sarah Ahmed, Noreen Aghaa, Selena Ameen, and Tom Weller.
+  </p>
+
+  <break time="700ms"/>
+
+  <p>
+    <prosody rate="slow">Key Discussion Points.</prosody>
+  </p>
+
+  <p>
+    <prosody rate="slow">First — Roadmap Priorities.</prosody>
+    <break time="300ms"/>
+    The team aligned on three focus areas for Q2:
+    improving onboarding flow,
+    <break time="200ms"/>
+    launching the mobile dashboard,
+    <break time="200ms"/>
+    and addressing the top five customer-reported bugs.
+    <break time="300ms"/>
+    Engineering confirmed capacity supports all three, provided design assets are delivered by April 28th.
+  </p>
+
+  <break time="500ms"/>
+
+  <p>
+    <prosody rate="slow">Second — Mobile Dashboard Timeline.</prosody>
+    <break time="300ms"/>
+    Updated wireframes were approved with minor revisions to the navigation bar.
+    <break time="200ms"/>
+    Target release date is <prosody rate="slow">May 30th</prosody>.
+    A beta will go out to 200 selected users on May 16th.
+  </p>
+
+  <break time="500ms"/>
+
+  <p>
+    <prosody rate="slow">Third — Customer Feedback Review.</prosody>
+    <break time="300ms"/>
+    The <sub alias="Net Promoter Score">NPS</sub>
+    dropped from 47 to 41 in Q1, largely tied to onboarding friction.
+    <break time="300ms"/>
+    A dedicated sprint is proposed for the first two weeks of May to address the top three onboarding drop-off points.
+  </p>
+
+  <break time="700ms"/>
+
+  <p>
+    <prosody rate="slow" volume="loud">Action Items.</prosody>
+    <break time="400ms"/>
+  </p>
+
+  <p>
+    Noreen Aghaa is responsible for revised engineering estimates, due April 18th.
+    <break time="300ms"/>
+    Selena Ameen will deliver final mobile design assets by April 28th.
+    <break time="300ms"/>
+    Tom Weller is drafting the beta recruitment email, due April 22nd.
+    <break time="300ms"/>
+    Sarah Ahmed will schedule the May 9th check-in by April 17th.
+  </p>
+
+  <break time="700ms"/>
+
+  <p>
+    <prosody rate="slow">Next Meeting.</prosody>
+    <break time="300ms"/>
+    April 25th, 2025 at <say-as interpret-as="time">2:00pm</say-as>.
+    <break time="200ms"/>
+    Agenda: Engineering estimate review and onboarding sprint kickoff.
+  </p>
+
+  <break time="400ms"/>
+
+  <p>End of summary.</p>
+</speak>
