@@ -1,5 +1,5 @@
 Meeting Summary — Q2 Product Planning
-Date: April 15, 2025
+Date: April 15
 Attendees: Sarah Ahmed (Product), Noreen Aghaa (Engineering), Selena Ameen (Design), Tom Weller (Marketing)
 Platform: AWS | Storage: S3
 
@@ -27,5 +27,5 @@ Owner: Tom Weller     | Task: Beta recruitment email        | Due: April 22
 Owner: Sarah Ahmed    | Task: Schedule May 9 check-in       | Due: April 17
 
 --- Next Meeting ---
-Date: April 25, 2025 at 2:00 PM
+Date: April 25 at 2:00 PM
 Agenda: Engineering estimate review and onboarding sprint kickoff
