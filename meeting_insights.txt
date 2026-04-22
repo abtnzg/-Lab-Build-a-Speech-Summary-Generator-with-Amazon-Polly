@@ -1,17 +1,18 @@
 Meeting Summary — Q2 Product Planning
 Date: April 15, 2025
 Attendees: Sarah Ahmed (Product), Noreen Aghaa (Engineering), Selena Ameen (Design), Tom Weller (Marketing)
+Platform: AWS | Storage: S3
 
 --- Key Discussion Points ---
 
 1. Roadmap Priorities
-The team aligned on three focus areas for Q2: improving onboarding flow, launching the mobile dashboard, and addressing the top five customer-reported bugs. Noreen confirmed engineering capacity supports all three if design assets are delivered by April 28.
+The team reviewed Q1 KPI results and noted that the Q1 NPS dropped from 47 to 41, flagged as a top concern heading into Q2. The team then aligned on three focus areas for Q2: improving onboarding flow, launching the mobile dashboard, and addressing the top five customer-reported bugs. Noreen confirmed engineering capacity supports all three priorities if design assets are delivered by April 28. All services will continue to be hosted on AWS, with output files stored in S3.
 
 2. Mobile Dashboard Timeline
 Selena presented updated wireframes. The team approved the layout with minor revisions to the navigation bar. Target release date is May 30. A beta will go out to 200 selected users on May 16.
 
 3. Customer Feedback Review
-Tom shared NPS data from Q1. The score dropped from 47 to 41, largely tied to onboarding friction. Sarah Ahmed proposed a dedicated sprint in the first two weeks of May to address the top three onboarding drop-off points.
+The Q1 NPS drop was discussed in further detail. Sarah Ahmed proposed a dedicated sprint in the first two weeks of May to address the top three onboarding drop-off points identified in the KPI report.
 
 4. Open Items
 - Noreen to share revised engineering estimates by April 18.
@@ -21,9 +22,9 @@ Tom shared NPS data from Q1. The score dropped from 47 to 41, largely tied to on
 
 --- Action Items Summary ---
 Owner: Noreen Aghaa   | Task: Revised engineering estimates | Due: April 18
-Owner: Selena Ameen   | Task: Final mobile design assets  | Due: April 28
-Owner: Tom Weller     | Task: Beta recruitment email      | Due: April 22
-Owner: Sarah Ahmed    | Task: Schedule May 9 check-in     | Due: April 17
+Owner: Selena Ameen   | Task: Final mobile design assets    | Due: April 28
+Owner: Tom Weller     | Task: Beta recruitment email        | Due: April 22
+Owner: Sarah Ahmed    | Task: Schedule May 9 check-in       | Due: April 17
 
 --- Next Meeting ---
 Date: April 25, 2025 at 2:00 PM

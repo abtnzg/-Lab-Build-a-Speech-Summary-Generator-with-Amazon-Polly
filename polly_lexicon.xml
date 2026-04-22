@@ -13,18 +13,18 @@
   </lexeme>
 
   <lexeme>
-    <grapheme>NPS</grapheme>
-    <alias>Net Promoter Score</alias>
-  </lexeme>
-
-  <lexeme>
     <grapheme>S3</grapheme>
     <alias>Simple Storage Service</alias>
   </lexeme>
 
   <lexeme>
-    <grapheme>SSML</grapheme>
-    <alias>Speech Synthesis Markup Language</alias>
+    <grapheme>NPS</grapheme>
+    <alias>Net Promoter Score</alias>
+  </lexeme>
+
+  <lexeme>
+    <grapheme>KPI</grapheme>
+    <alias>Key Performance Indicator</alias>
   </lexeme>
 
   <lexeme>

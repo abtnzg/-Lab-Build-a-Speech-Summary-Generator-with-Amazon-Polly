@@ -3,6 +3,7 @@
     Meeting Summary.
     Q2 Product Planning. Recorded on April 15, 2025.
     Attendees: Sarah Ahmed, Noreen Aghaa, Selena Ameen, and Tom Weller.
+    Platform: AWS. Storage: S3.
   </p>
 
   <p>
@@ -11,11 +12,13 @@
 
   <p>
     First — Roadmap Priorities.
-    The team aligned on three focus areas for Q2:
+    The team reviewed Q1 KPI results and noted that the Q1 NPS dropped from 47 to 41, flagged as a top concern heading into Q2.
+    The team then aligned on three focus areas for Q2:
     improving onboarding flow,
     launching the mobile dashboard,
     and addressing the top five customer-reported bugs.
-    Engineering confirmed capacity supports all three, provided design assets are delivered by April 28th.
+    Engineering confirmed capacity supports all three priorities, provided design assets are delivered by April 28th.
+    All services will continue to be hosted on AWS, with output files stored in S3.
   </p>
 
   <p>
@@ -30,10 +33,9 @@
   <p>
     <prosody rate="slow">Third — Customer Feedback Review.</prosody>
     <break time="300ms"/>
-    The <sub alias="Net Promoter Score">NPS</sub>
-    dropped from 47 to 41 in Q1, largely tied to onboarding friction.
+    The Q1 NPS drop was discussed in further detail.
     <break time="300ms"/>
-    A dedicated sprint is proposed for the first two weeks of May to address the top three onboarding drop-off points.
+    Sarah Ahmed proposed a dedicated sprint in the first two weeks of May to address the top three onboarding drop-off points identified in the KPI report.
   </p>
 
   <break time="700ms"/>
