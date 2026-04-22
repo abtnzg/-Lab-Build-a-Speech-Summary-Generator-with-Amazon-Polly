@@ -1,7 +1,7 @@
 <speak>
   <p>
     Meeting Summary.
-    Q2 Product Planning. Recorded on April 15, 2025.
+    Q2 Product Planning. Recorded on April 15.
     Attendees: Sarah Ahmed, Noreen Aghaa, Selena Ameen, and Tom Weller.
     Platform: AWS. Storage: S3.
   </p>
@@ -60,7 +60,7 @@
   <p>
     <prosody rate="slow">Next Meeting.</prosody>
     <break time="300ms"/>
-    April 25th, 2025 at <say-as interpret-as="time">2:00pm</say-as>.
+    April 25th at <say-as interpret-as="time">2:00pm</say-as>.
     <break time="200ms"/>
     Agenda: Engineering estimate review and onboarding sprint kickoff.
   </p>
